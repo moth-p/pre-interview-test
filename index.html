@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Cards List</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-50 p-16 text-gray-900">
+    <!-- 頂部：寬版 / 窄版 標示 -->
+    <header>
+      <p class="py-4 text-center font-bold">
+        <span class="lg:hidden">窄版</span>
+        <span class="hidden lg:inline">寬版</span>
+      </p>
+    </header>
+
+    <!-- 卡片 grid：窄版 3 欄；寬版 4 欄，卡 1、2 跨 2 欄 -->
+    <main class="mx-auto max-w-6xl px-4">
+      <div class="grid grid-cols-3 gap-3 lg:grid-cols-4 lg:gap-6">
+
+        <!-- 卡 1（寬版大卡） -->
+        <article class="flex flex-col lg:aspect-square rounded-md border border-gray-200 bg-white lg:col-span-2 lg:overflow-hidden">
+          <div class="flex flex-row-reverse items-start gap-2 p-2 pb-0 mb-[1.5lh] lg:mb-0 lg:min-h-0 lg:flex-1 lg:flex-col lg:gap-0 lg:p-0">
+            <div class="bg-gray-300 size-8 shrink-0 rounded-full object-cover sm:size-12 lg:h-auto lg:min-h-0 lg:w-full lg:flex-1 lg:rounded-none" aria-hidden="true"></div>
+            <div class="min-w-0 flex-1 wrap-break-word lg:flex-none lg:px-3 lg:pt-3">
+              <p class="text-[11px] sm:text-sm lg:text-base">HO CHI MINH CITY (SGN) –</p>
+              <p class="text-[11px] sm:text-sm lg:text-base">SAN FRANCISCO (SFO)</p>
+              <p class="text-[10px] text-gray-500 sm:text-xs">2021/05/26 - 2021/06/01</p>
+            </div>
+          </div>
+          <div class="mt-auto p-2 pt-0 lg:flex lg:items-end lg:justify-between lg:gap-2 lg:p-3">
+            <p class="leading-tight">
+              <span class="text-[10px] text-gray-500 sm:text-xs">來回</span>
+              <span class="text-sm font-bold text-orange-700 sm:text-base lg:text-lg">TWD 19,848</span>
+              <span class="text-[10px] text-gray-500 sm:text-xs">起</span>
+            </p>
+            <a href="#" aria-label="前往購票" class="hidden size-8 shrink-0 items-center justify-center rounded-full border border-orange-700 text-orange-700 hover:bg-orange-50 lg:flex">
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </a>
+            <a href="#" class="mt-2 block w-full rounded-sm bg-orange-700 py-1 text-center text-[11px] text-white hover:bg-orange-800 sm:text-sm lg:hidden">前往購票</a>
+          </div>
+        </article>
+
+        <!-- 卡 2（寬版大卡） -->
+        <article class="flex flex-col lg:aspect-square rounded-md border border-gray-200 bg-white lg:col-span-2 lg:overflow-hidden">
+          <div class="flex flex-row-reverse items-start gap-2 p-2 pb-0 mb-[1.5lh] lg:mb-0 lg:min-h-0 lg:flex-1 lg:flex-col lg:gap-0 lg:p-0">
+            <div class="bg-gray-300 size-8 shrink-0 rounded-full object-cover sm:size-12 lg:h-auto lg:min-h-0 lg:w-full lg:flex-1 lg:rounded-none" aria-hidden="true"></div>
+            <div class="min-w-0 flex-1 break-words lg:flex-none lg:px-3 lg:pt-3">
+              <p class="text-[11px] sm:text-sm lg:text-base">台北(桃園機場) - TPE -</p>
+              <p class="text-[11px] sm:text-sm lg:text-base">第三新東京市 - NTK</p>
+              <p class="text-[10px] text-gray-500 sm:text-xs">2021/05/26 - 2021/06/01</p>
+            </div>
+          </div>
+          <div class="mt-auto p-2 pt-0 lg:flex lg:items-end lg:justify-between lg:gap-2 lg:p-3">
+            <p class="leading-tight">
+              <span class="text-[10px] text-gray-500 sm:text-xs">來回</span>
+              <span class="text-sm font-bold text-orange-700 sm:text-base lg:text-lg">TWD 19,848</span>
+              <span class="text-[10px] text-gray-500 sm:text-xs">起</span>
+            </p>
+            <a href="#" aria-label="前往購票" class="hidden size-8 shrink-0 items-center justify-center rounded-full border border-orange-700 text-orange-700 hover:bg-orange-50 lg:flex">
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </a>
+            <a href="#" class="mt-2 block w-full rounded-sm bg-orange-700 py-1 text-center text-[11px] text-white hover:bg-orange-800 sm:text-sm lg:hidden">前往購票</a>
+          </div>
+        </article>
+
+        <!-- 卡 3（寬版小卡） -->
+        <article class="flex flex-col lg:aspect-3/4 rounded-md border border-gray-200 bg-white lg:overflow-hidden">
+          <div class="flex flex-row-reverse items-start gap-2 p-2 pb-0 mb-[1.5lh] lg:mb-0 lg:min-h-0 lg:flex-1 lg:flex-col lg:gap-0 lg:p-0">
+            <div class="bg-gray-300 size-8 shrink-0 rounded-full object-cover sm:size-12 lg:h-auto lg:min-h-0 lg:w-full lg:flex-1 lg:rounded-none" aria-hidden="true"></div>
+            <div class="min-w-0 flex-1 break-words lg:flex-none lg:px-3 lg:pt-3">
+              <p class="text-[11px] sm:text-sm lg:text-base">HO CHI MINH CITY (SGN) –</p>
+              <p class="text-[11px] sm:text-sm lg:text-base">SAN FRANCISCO (SFO)</p>
+              <p class="text-[10px] text-gray-500 sm:text-xs">2021/05/26 - 2021/06/01</p>
+            </div>
+          </div>
+          <div class="mt-auto p-2 pt-0 lg:flex lg:items-end lg:justify-between lg:gap-2 lg:p-3">
+            <p class="leading-tight">
+              <span class="text-[10px] text-gray-500 sm:text-xs lg:block">來回</span>
+              <span class="text-sm font-bold text-orange-700 sm:text-base lg:text-lg">TWD 19,848</span>
+              <span class="text-[10px] text-gray-500 sm:text-xs">起</span>
+            </p>
+            <a href="#" aria-label="前往購票" class="hidden size-8 shrink-0 items-center justify-center rounded-full border border-orange-700 text-orange-700 hover:bg-orange-50 lg:flex">
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </a>
+            <a href="#" class="mt-2 block w-full rounded-sm bg-orange-700 py-1 text-center text-[11px] text-white hover:bg-orange-800 sm:text-sm lg:hidden">前往購票</a>
+          </div>
+        </article>
+
+        <!-- 卡 4（寬版小卡） -->
+        <article class="flex flex-col lg:aspect-3/4 rounded-md border border-gray-200 bg-white lg:overflow-hidden">
+          <div class="flex flex-row-reverse items-start gap-2 p-2 pb-0 mb-[1.5lh] lg:mb-0 lg:min-h-0 lg:flex-1 lg:flex-col lg:gap-0 lg:p-0">
+            <div class="bg-gray-300 size-8 shrink-0 rounded-full object-cover sm:size-12 lg:h-auto lg:min-h-0 lg:w-full lg:flex-1 lg:rounded-none" aria-hidden="true"></div>
+            <div class="min-w-0 flex-1 break-words lg:flex-none lg:px-3 lg:pt-3">
+              <p class="text-[11px] sm:text-sm lg:text-base">台北(桃園機場) - TPE -</p>
+              <p class="text-[11px] sm:text-sm lg:text-base">第三新東京市 - NTK</p>
+              <p class="text-[10px] text-gray-500 sm:text-xs">2021/05/26 - 2021/06/01</p>
+            </div>
+          </div>
+          <div class="mt-auto p-2 pt-0 lg:flex lg:items-end lg:justify-between lg:gap-2 lg:p-3">
+            <p class="leading-tight">
+              <span class="text-[10px] text-gray-500 sm:text-xs lg:block">來回</span>
+              <span class="text-sm font-bold text-orange-700 sm:text-base lg:text-lg">TWD 19,848</span>
+              <span class="text-[10px] text-gray-500 sm:text-xs">起</span>
+            </p>
+            <a href="#" aria-label="前往購票" class="hidden size-8 shrink-0 items-center justify-center rounded-full border border-orange-700 text-orange-700 hover:bg-orange-50 lg:flex">
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </a>
+            <a href="#" class="mt-2 block w-full rounded-sm bg-orange-700 py-1 text-center text-[11px] text-white hover:bg-orange-800 sm:text-sm lg:hidden">前往購票</a>
+          </div>
+        </article>
+
+        <!-- 卡 5（寬版小卡） -->
+        <article class="flex flex-col lg:aspect-3/4 rounded-md border border-gray-200 bg-white lg:overflow-hidden">
+          <div class="flex flex-row-reverse items-start gap-2 p-2 pb-0 mb-[1.5lh] lg:mb-0 lg:min-h-0 lg:flex-1 lg:flex-col lg:gap-0 lg:p-0">
+            <div class="bg-gray-300 size-8 shrink-0 rounded-full object-cover sm:size-12 lg:h-auto lg:min-h-0 lg:w-full lg:flex-1 lg:rounded-none" aria-hidden="true"></div>
+            <div class="min-w-0 flex-1 break-words lg:flex-none lg:px-3 lg:pt-3">
+              <p class="text-[11px] sm:text-sm lg:text-base">台北(桃園機場) - TPE -</p>
+              <p class="text-[11px] sm:text-sm lg:text-base">⾼譚市 - NYC</p>
+              <p class="text-[10px] text-gray-500 sm:text-xs">2021/05/26 - 2021/06/01</p>
+            </div>
+          </div>
+          <div class="mt-auto p-2 pt-0 lg:flex lg:items-end lg:justify-between lg:gap-2 lg:p-3">
+            <p class="leading-tight">
+              <span class="text-[10px] text-gray-500 sm:text-xs lg:block">來回</span>
+              <span class="text-sm font-bold text-orange-700 sm:text-base lg:text-lg">TWD 19,848</span>
+              <span class="text-[10px] text-gray-500 sm:text-xs">起</span>
+            </p>
+            <a href="#" aria-label="前往購票" class="hidden size-8 shrink-0 items-center justify-center rounded-full border border-orange-700 text-orange-700 hover:bg-orange-50 lg:flex">
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </a>
+            <a href="#" class="mt-2 block w-full rounded-sm bg-orange-700 py-1 text-center text-[11px] text-white hover:bg-orange-800 sm:text-sm lg:hidden">前往購票</a>
+          </div>
+        </article>
+
+        <!-- 卡 6（寬版小卡） -->
+        <article class="flex flex-col lg:aspect-3/4 rounded-md border border-gray-200 bg-white lg:overflow-hidden">
+          <div class="flex flex-row-reverse items-start gap-2 p-2 pb-0 mb-[1.5lh] lg:mb-0 lg:min-h-0 lg:flex-1 lg:flex-col lg:gap-0 lg:p-0">
+            <div class="bg-gray-300 size-8 shrink-0 rounded-full object-cover sm:size-12 lg:h-auto lg:min-h-0 lg:w-full lg:flex-1 lg:rounded-none" aria-hidden="true"></div>
+            <div class="min-w-0 flex-1 break-words lg:flex-none lg:px-3 lg:pt-3">
+              <p class="text-[11px] sm:text-sm lg:text-base">台北(桃園機場) - TPE -</p>
+              <p class="text-[11px] sm:text-sm lg:text-base">多倫多 - YYZ</p>
+              <p class="text-[10px] text-gray-500 sm:text-xs">2021/05/26 - 2021/06/01</p>
+            </div>
+          </div>
+          <div class="mt-auto p-2 pt-0 lg:flex lg:items-end lg:justify-between lg:gap-2 lg:p-3">
+            <p class="leading-tight">
+              <span class="text-[10px] text-gray-500 sm:text-xs lg:block">來回</span>
+              <span class="text-sm font-bold text-orange-700 sm:text-base lg:text-lg">TWD 19,848</span>
+              <span class="text-[10px] text-gray-500 sm:text-xs">起</span>
+            </p>
+            <a href="#" aria-label="前往購票" class="hidden size-8 shrink-0 items-center justify-center rounded-full border border-orange-700 text-orange-700 hover:bg-orange-50 lg:flex">
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </a>
+            <a href="#" class="mt-2 block w-full rounded-sm bg-orange-700 py-1 text-center text-[11px] text-white hover:bg-orange-800 sm:text-sm lg:hidden">前往購票</a>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <!-- 頁尾：寬版左右排列；窄版上下排列 -->
+    <footer class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 lg:flex-row lg:items-center lg:justify-between">
+      <p class="mx-auto max-w-60 wrap-break-word text-left text-xs lg:mx-0 lg:max-w-none lg:flex-1">★現在沒關係我就是式已今晚沒了，做出感受不知⾯寫去的，還我還後⼜哥果真⽐要的⼿的⽔。</p>
+      <a href="#" class="self-center rounded-sm border border-gray-400 px-4 py-2 text-xs no-underline lg:self-auto lg:rounded-none lg:border-0 lg:p-0 lg:underline">More better fares &gt;</a>
+    </footer>
+  </body>
+</html>
